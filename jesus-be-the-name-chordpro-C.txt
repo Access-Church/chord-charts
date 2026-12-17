@@ -1,0 +1,89 @@
+{title: Jesus Be The Name}
+{artist: Davide Mutendji, Mitch Wong, Steven Furtick, Tiffany Hudson}
+{subtitle: (based on the recording by Elevation Worship)}
+{key: C}
+{tempo: 64}
+{time: 4/4}
+{ccli_license: 2935500}
+{ccli: 7268962}
+{copyright: 2025 Bell Music Publishing | Original Wong Publishing | Music by Elevation Worship Publishing}
+{footer: For use solely with the SongSelect® Terms of Use. All rights reserved. www.ccli.com}
+
+{comment: Intro}
+[|][C]      [G/C]     [|][F2]                      [|][C]      [G/C]     [|][F2]                      [|]
+
+{comment: Verse 1}
+[C]I could sing [G/B] Your Name [F] for all my life
+[C] And still [G/B] find more [F] to love each time
+[Am]      [G]Jesus be the Name ever [F]on my lips
+[Am]      It's [G]sweeter every time that I [F]call on it
+
+{comment: Chorus 1}
+There's just something 'bout Your [Dm7]Name
+There's just something 'bout Your [F]Name
+There's just something 'bout Your [C]Name
+That makes me cry ho     [G]- ly
+There is no other [Dm7]Name      there is no other [F]Name
+There is no other [C]Name     Jesus You're wor     [G]- thy
+
+{comment: Verse 2}
+[C]You have been [G/B] the friend [Dm7] who nev [F]- er left
+[C] I won't [G/B] forget [Dm7] Your faith [F]- fulness
+[Am]      [G]Jesus be the Name ever [F]on my lips
+[Am]      It's [G]sweeter every time that I [F]call on it     (To Ch. 1)
+
+{comment: Instrumental 1}
+[||:][Dm7]      [|][F]           [|][Am]        [|][G]           [:||]
+
+{comment: Bridge}
+Jesus Your Name [Dm7] is like the morning light
+The [F]one the darkness can't deny
+The [Am]resurrection and the life      Je     [G]- sus
+
+Jesus Your Name [Dm7] can save Your Name can heal
+Your [F]Name can make the storm be still
+You [Am]never fail You never will      Je     [G]- sus
+
+Jesus the Bread [Dm7] of Life broken for us
+The [F]wounded and the worthy one
+The [Am]first and last and still to come      Je     [G]- sus
+
+Jesus the King [Dm7] who overwhelmed the grave
+The [F]Lord who will forever reign
+The [Am]Name above all other names     Je     [G]- sus
+
+{comment: Chorus 2}
+Jesus be the [Dm7]Name     Jesus be the [F]Name
+Jesus be the [C]Name     that gets all the glo     [G]- ry
+Jesus be the [Dm7]Name     Jesus be the [F]Name
+Jesus be the [C]Name     that gets all the glo     [G]- ry
+
+{comment: Interlude 1a}
+[Dm7]Oh      [F]oh      [Am]oh      Je     [G]- sus
+[Dm7]Oh      [F]oh      [Am]oh      Je     [G]- sus     (To Ch. 2)
+
+{comment: Interlude 1b}
+[Dm7]Oh      [F]oh      [C]oh      Je     [G]- sus
+[Dm7]Oh      [F]oh      [C]oh      Je     [G]- sus
+
+{comment: Instrumental 2}
+[||:][Dm7]      [|][F]           [|][C]           [|][G]           [:||]     (To Ch. 2)
+
+{comment: Chorus 3}
+There's healing in Your [Dm7]Name      there's healing in Your [F]Name
+There's healing in Your [C]Name      it makes me cry ho     [G]- ly
+There's freedom in Your [Dm7]Name      there's freedom in Your [F]Name
+There's freedom in Your [C]Name      it makes me cry ho     [G]- ly
+
+{comment: Chorus 4}
+There's salvation in Your [Dm7]Name      salvation in Your [F]Name
+Salvation in Your [C]Name      it makes me cry ho     [G]- ly
+Jesus be the [Dm7]Name     Jesus be the [F]Name
+Jesus be the [C]Name     that gets all the glo     [G]- ry     [F]
+
+
+
+CCLI Song # 7268962
+© 2025 Bell Music Publishing | Original Wong Publishing | Music by Elevation Worship Publishing
+For use solely with the SongSelect® Terms of Use. All rights reserved. www.ccli.com
+CCLI License # 2935500

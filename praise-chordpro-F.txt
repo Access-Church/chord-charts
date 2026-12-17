@@ -1,0 +1,94 @@
+{title: Praise}
+{artist: Brandon Lake, Chandler Moore, Chris Brown, Cody Carnes, Pat Barrett, Steven Furtick}
+{subtitle: (based on the recording by Elevation Worship, feat. Brandon Lake, Chris Brown, & Chandler Moore)}
+{key: F}
+{tempo: 127}
+{time: 4/4}
+{ccli_license: 2935500}
+{ccli: 7213077}
+{copyright: 2023 Capitol CMG Genesis | Capitol CMG Paragon | Housefires Sounds | Writer's Roof Publishing | Brandon Lake Music | Music by Elevation Worship Publishing | For Humans Publishing | Maverick City Publishing}
+{footer: For use solely with the SongSelect® Terms of Use. All rights reserved. www.ccli.com}
+
+{comment: Intro}
+[|][N.C.]        [|][N.C.]        [|][N.C.]        [|][N.C.]        [|]
+
+[N.C.] Let ev'rything that has breath
+[N.C.] Praise the Lord, praise the Lord
+[N.C.] Let ev'rything that has breath
+[N.C.] Praise the Lord, praise the Lord
+
+{comment: Verse 1}
+I’ll [F]praise in the valley, [Bb/F]praise on the [F]mountain
+I’ll [C]praise when I’m sure, [Bb] praise when I’m [F]doubting
+I’ll [F]praise when outnumbered, [Bb/F]praise when sur - [F]rounded
+'Cause [C]praise is the water [Bb] my enemies [F]drown in
+
+{comment: Pre-Chorus}
+As [C]long as I’m breathing, [Bb]I’ve got a reason to
+
+{comment: Chorus 1}
+[Dm]Praise [Bb]   the Lord, [F] oh, my soul [C]
+[Dm]Praise [Bb]   the Lord, [F] oh, my soul [C]
+
+{comment: Verse 2}
+I’ll [F]praise when I feel it and I’ll [Bb/F]praise when I [F]don’t
+I’ll [C]praise 'cause I know [Bb] You’re still in con - [F]trol
+'Cause my [F]praise is a weapon, it’s [Bb/F]more than a [F]sound
+My [C]praise is the shout [Bb] that brings Jericho [F]down
+
+{comment: Pre-Chorus}
+As [C]long as I’m breathing, [Bb]I’ve got a reason to
+
+{comment: Chorus 2}
+[Dm]Praise [Bb]   the Lord, [F] oh, my soul [C]
+[Dm]Praise [Bb]   the Lord, [F] oh, my soul [C]
+[Dm]I won’t be quiet, my [Bb]God is alive
+[F]How could I keep it in - [C]side
+[Dm]Praise [Bb]   the Lord, [F] oh, my soul [C]
+
+{comment: Instrumental 1}
+[||:][F]          [|][F]          [|][F]          [|][F]          [:||]
+
+{comment: Bridge 1a}
+I’ll [F]praise 'cause You’re sov'reign, [Bb/F]praise 'cause You reign
+[C/F]Praise 'cause You rose and de - [Bb/F]feated the grave
+I’ll [F]praise 'cause You’re faithful, [Bb/F]praise 'cause You’re true
+[C/F]Praise 'cause there’s nobody [Bb/F]greater than You
+
+{comment: Bridge 1b}
+I’ll [F]praise 'cause You’re sov'reign, [Gm7]praise 'cause You reign
+[Dm]Praise 'cause You rose and de - [Bb]feated the grave
+I’ll [F]praise 'cause You’re faithful, [Gm7]praise 'cause You’re true
+[Dm]Praise 'cause there’s nobody [Bb]greater than You
+
+{comment: Chorus 3}
+[Dm]Praise [Bb]   the Lord, [F] oh, my soul [C]
+[Dm]Praise [Bb]   the Lord, [F/C] oh, my soul [C]
+[Dm]Praise [Bb]   the Lord, [F] oh, my soul [C]
+[Dm]Praise [Bb]   the Lord, [F] oh, my soul [C]
+[Dm]I won’t be quiet, my [Bb]God is alive
+[F]How could I keep it in - [C]side
+[Dm]I won’t be quiet, my [Bb]God is alive
+[F]How could I keep it in - [C]side
+[Dm]I won’t be quiet, my [Bb]God is alive
+[F]How could I keep it in - [C]side
+[Dm]Praise [Bb]   the Lord, [F] oh, my soul [C]
+
+{comment: Instrumental 2}
+[||:][Dm]       [|][Bb]            [|][F]            [|][C]            [:||]
+
+{comment: Ending}
+[F] Let ev'rything that has breath
+[N.C.] Praise the Lord, praise the Lord
+[N.C.] Let ev'rything that has breath
+[N.C.] Praise the Lord, praise the Lord
+[N.C.] Let ev'rything that has breath
+[N.C.] Praise the Lord, praise the Lord
+[N.C.] Let ev'rything that has breath
+[N.C.] Praise the Lord, praise the Lord
+
+CCLI Song # 7213077
+© 2023 Capitol CMG Genesis | Capitol CMG Paragon | Housefires Sounds | Writer's Roof Publishing | Brandon Lake Music | Music by Elevation Worship Publishing
+ | For Humans Publishing | Maverick City Publishing
+For use solely with the SongSelect® Terms of Use. All rights reserved. www.ccli.com
+CCLI License # 2935500
