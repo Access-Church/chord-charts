@@ -1,0 +1,710 @@
+{
+  "version": 2,
+  "exportedAt": 1797484923656,
+  "songs": [
+    {
+      "id": "seed-brown-eyed-girl",
+      "title": "Brown Eyed Girl",
+      "artist": "Van Morrison",
+      "key": "G",
+      "bpm": 150,
+      "duration": 183,
+      "tags": [
+        "classic",
+        "singalong",
+        "feel-good",
+        "rock"
+      ],
+      "content": "{title: Brown Eyed Girl}\n{artist: Van Morrison}\n{key: G}\n{bpm: 150}\n{time: 4/4}\n{duration: 3:03}\n{tags: classic, singalong, feel-good, rock}\n\n{start_of_verse: Verse 1}\n[G]Hey, where did [C]we go\n[G]Days when the [D]rains came\n[G]Down in the [C]hollow\n[G]Playing a [D]new game\n[G]Laughing and a [C]running, hey hey\n[G]Skipping and a [D]jumping\n[G]In the misty [C]morning fog with\n[G]Our, [D]our hearts a thumpin' and\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[C]You, [D]my brown eyed [G]girl [Em]\n[C]You, [D]my brown eyed [G]girl [D]\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\n[G]Whatever [C]happened\n[G]To Tuesday and [D]so slow\n[G]Going down the [C]old mine with a\n[G]Transistor [D]radio\n[G]Standing in the [C]sunlight laughing\n[G]Hiding behind a [D]rainbow's wall\n[G]Slipping and a [C]sliding\n[G]All a[D]long the waterfall with\n{end_of_verse}\n\n{chorus}\n\n{start_of_bridge: Bridge}\n[D7]Do you remember when we used to [G]sing\nSha la la [C]la la la la [G]la la la la te [D]da\n[G]Sha la la [C]la la la la [G]la la la la te [D]da la te [G]da\n{end_of_bridge}\n\n{start_of_verse: Verse 3}\n[G]So hard to [C]find my way\n[G]Now that I'm all [D]on my own\n[G]I saw you just the [C]other day\n[G]My, how [D]you have grown\n[G]Cast my memory [C]back there, Lord\n[G]Sometimes I'm [D]overcome thinking about it\n[G]Making love in the [C]green grass\n[G]Behind the [D]stadium with\n{end_of_verse}\n\n{chorus}\n\n{start_of_bridge: Outro}\n[D7]Do you remember when we used to [G]sing\nSha la la [C]la la la la [G]la la la la te [D]da\n[G]Sha la la [C]la la la la [G]la la la la te [D]da la te [G]da\n{end_of_bridge}\n",
+      "createdAt": 1797484790775,
+      "updatedAt": 1797484790775
+    },
+    {
+      "id": "seed-don-t-look-back-in-anger",
+      "title": "Don't Look Back in Anger",
+      "artist": "Oasis",
+      "key": "C",
+      "bpm": 82,
+      "duration": 288,
+      "tags": [
+        "britpop",
+        "classic",
+        "singalong",
+        "anthem"
+      ],
+      "content": "{title: Don't Look Back in Anger}\n{artist: Oasis}\n{key: C}\n{bpm: 82}\n{time: 4/4}\n{duration: 4:48}\n{tags: britpop, classic, singalong, anthem}\n\n{start_of_verse: Intro}\n[C] [F] [C] [F]\n{end_of_verse}\n\n{start_of_verse: Verse 1}\n[C]Slip inside the [G]eye of your [Am]mind\nDon't you [E]know you might [F]find\n[G]A better place to [C]play [Am] [G]\n[C]You said that [G]you'd never [Am]been\nBut all the [E]things that you've [F]seen\n[G]Slowly fade a[C]way [Am] [G]\n{end_of_verse}\n\n{start_of_bridge: Pre-Chorus}\n[F]So I start a revo[Fm]lution from my [C]bed\n[F]'Cause you said the [Fm]brains I had went to my [C]head\n[F]Step outside, the [Fm]summertime's in [C]bloom\n[G]Stand up beside the fireplace, [E]take that look from off your face\n'Cause [Am]you ain't ever [G]gonna burn my [F]heart out [G]\n{end_of_bridge}\n\n{start_of_chorus: Chorus}\n[C]So [G]Sally can [Am]wait, she [E]knows it's too [F]late\nAs we're [G]walking on [C]by [Am] [G]\n[C]Her [G]soul [Am]slides a[E]way [F]\nBut [G]don't look back in anger, [C]I heard you [Am]say [G]\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\n[C]Take me to the [G]place where you [Am]go\nWhere [E]nobody [F]knows\n[G]If it's night or [C]day [Am] [G]\n[C]Please don't put your [G]life in the [Am]hands\nOf a [E]rock and roll [F]band\nWho'll [G]throw it all a[C]way [Am] [G]\n{end_of_verse}\n\n{start_of_bridge: Pre-Chorus}\n[F]I'm gonna start a revo[Fm]lution from my [C]bed\n[F]'Cause you said the [Fm]brains I had went to my [C]head\n[F]Step outside, 'cause [Fm]summertime's in [C]bloom\n[G]Stand up beside the fireplace, [E]take that look from off your face\n'Cause [Am]you ain't ever [G]gonna burn my [F]heart out [G]\n{end_of_bridge}\n\n{chorus}\n\n{chorus}\n\n{comment: Last line changes to \"don't look back in anger, at least not today\"}\n",
+      "createdAt": 1797484790777,
+      "updatedAt": 1797484790777
+    },
+    {
+      "id": "seed-don-t-stop-believin",
+      "title": "Don't Stop Believin'",
+      "artist": "Journey",
+      "key": "E",
+      "bpm": 118,
+      "duration": 250,
+      "tags": [
+        "rock",
+        "anthem",
+        "singalong",
+        "closer"
+      ],
+      "techNotes": "Build lighting through the song — starts low, full blast at \"Don't stop\". Confetti on last chorus if available.",
+      "content": "{title: Don't Stop Believin'}\n{artist: Journey}\n{key: E}\n{bpm: 118}\n{time: 4/4}\n{duration: 4:10}\n{tags: rock, anthem, singalong, closer}\n{tech_notes: Build lighting through the song — starts low, full blast at \"Don't stop\". Confetti on last chorus if available.}\n\n{start_of_verse: Verse 1}\n[E]Just a small town girl\n[B]Livin' in a [G#m]lonely world\n[A]She took the midnight train goin'\n[E]any[B]where [A]\n{end_of_verse}\n\n{start_of_verse: Verse 2}\n[E]Just a city boy\n[B]Born and raised in [G#m]south Detroit\n[A]He took the midnight train goin'\n[E]any[B]where [A]\n{end_of_verse}\n\n{start_of_verse: Verse 3}\n[E]A singer in a [B]smoky room\n[G#m]A smell of wine and [A]cheap perfume\n[E]For a smile they can [B]share the night\nIt goes [G#m]on and on and [A]on and on\n{end_of_verse}\n\n{start_of_bridge: Pre-Chorus}\n[A]Strangers [B]waiting\n[E]Up and down the [G#m]boulevard\nTheir [A]shadows [B]searching in the [E]night [A]\n[A]Streetlights, [B]people\n[E]Living just to [G#m]find emotion\n[A]Hiding [B]somewhere in the [E]night [A]\n{end_of_bridge}\n\n{start_of_verse: Verse 4}\n[E]Working hard to [B]get my fill\n[G#m]Everybody [A]wants a thrill\n[E]Payin' anything to [B]roll the dice\nJust [G#m]one more [A]time\n{end_of_verse}\n\n{start_of_verse: Verse 5}\n[E]Some will win, [B]some will lose\n[G#m]Some were born to [A]sing the blues\n[E]Oh, the movie [B]never ends\nIt goes [G#m]on and on and [A]on and on\n{end_of_verse}\n\n{start_of_bridge: Pre-Chorus}\n[A]Strangers [B]waiting\n[E]Up and down the [G#m]boulevard\nTheir [A]shadows [B]searching in the [E]night [A]\n[A]Streetlights, [B]people\n[E]Living just to [G#m]find emotion\n[A]Hiding [B]somewhere in the [E]night [A]\n{end_of_bridge}\n\n{start_of_chorus: Chorus}\n[E]Don't stop [B]believin'\n[G#m]Hold on to that [A]feelin'\n[E]Streetlights, [B]peo[G#m]ple [A]\n{end_of_chorus}\n\n{comment: Repeat chorus, build to big ending}\n",
+      "createdAt": 1797484790778,
+      "updatedAt": 1797484790778
+    },
+    {
+      "id": "seed-eye-of-the-tiger",
+      "title": "Eye of the Tiger",
+      "artist": "Survivor",
+      "key": "Cm",
+      "bpm": 109,
+      "duration": 244,
+      "tags": [
+        "rock",
+        "anthem",
+        "crowd-pleaser",
+        "80s"
+      ],
+      "techNotes": "Punchy white strobes on the riff hits. Kick drum trigger for light flash if available.",
+      "content": "{title: Eye of the Tiger}\n{artist: Survivor}\n{key: Cm}\n{bpm: 109}\n{time: 4/4}\n{duration: 4:04}\n{tags: rock, anthem, crowd-pleaser, 80s}\n{tech_notes: Punchy white strobes on the riff hits. Kick drum trigger for light flash if available.}\n\n{start_of_verse: Verse 1}\n[Cm]Risin' up, [Bb]back on the [Ab]street\n[Cm]Did my time, took my [Bb]chances [Ab]\n[Cm]Went the distance, now I'm [Bb]back on my [Ab]feet\nJust a [Cm]man and his [Bb]will to sur[Ab]vive\n{end_of_verse}\n\n{start_of_verse: Verse 2}\n[Cm]So many times, it [Bb]happens too [Ab]fast\n[Cm]You trade your passion for [Bb]glory [Ab]\n[Cm]Don't lose your grip on the [Bb]dreams of the [Ab]past\nYou must [Cm]fight just to [Bb]keep them a[Ab]live\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nIt's the [Fm]eye of the tiger, it's the [Cm]thrill of the [Bb]fight\nRisin' [Ab]up to the challenge of our [Bb]rival\nAnd the [Fm]last known survivor stalks his [Cm]prey in the [Bb]night\nAnd he's [Ab]watchin' us [Bb]all with the [Cm]eye of the tiger\n{end_of_chorus}\n\n{start_of_verse: Verse 3}\n[Cm]Face to face, [Bb]out in the [Ab]heat\n[Cm]Hangin' tough, stayin' [Bb]hungry [Ab]\n[Cm]They stack the odds, still we [Bb]take to the [Ab]street\nFor the [Cm]kill, with the [Bb]skill to sur[Ab]vive\n{end_of_verse}\n\n{chorus}\n\n{start_of_verse: Verse 4}\n[Cm]Risin' up, [Bb]straight to the [Ab]top\n[Cm]Had the guts, got the [Bb]glory [Ab]\n[Cm]Went the distance, now I'm [Bb]not gonna [Ab]stop\nJust a [Cm]man and his [Bb]will to sur[Ab]vive\n{end_of_verse}\n\n{chorus}\n\n{comment: Repeat chorus to fade}\n",
+      "createdAt": 1797484790779,
+      "updatedAt": 1797484790779
+    },
+    {
+      "id": "seed-have-you-ever-seen-the-rain",
+      "title": "Have You Ever Seen the Rain",
+      "artist": "Creedence Clearwater Revival",
+      "key": "C",
+      "bpm": 116,
+      "duration": 160,
+      "tags": [
+        "classic-rock",
+        "singalong",
+        "feel-good"
+      ],
+      "content": "{title: Have You Ever Seen the Rain}\n{artist: Creedence Clearwater Revival}\n{key: C}\n{bpm: 116}\n{time: 4/4}\n{duration: 2:40}\n{tags: classic-rock, singalong, feel-good}\n\n{start_of_verse: Verse 1}\n[C]Someone told me long ago\nThere's a calm before the storm, I [G]know\nIt's been comin' [C]for some time\n[C]When it's over, so they say\nIt'll rain a sunny day, I [G]know\nShinin' down like [C]water\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[F]I wanna [G]know, have you [C]ever [Em]seen the [Am]rain\n[F]I wanna [G]know, have you [C]ever [Em]seen the [Am]rain\n[F]Comin' [G]down on a sunny [C]day\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\n[C]Yesterday and days before\nSun is cold and rain is hard, I [G]know\nBeen that way for [C]all my time\n[C]'Til forever, on it goes\nThrough the circle, fast and slow, I [G]know\nIt can't stop, I [C]wonder\n{end_of_verse}\n\n{chorus}\n\n{chorus}\n\n{comment: Repeat chorus to fade}\n",
+      "createdAt": 1797484790780,
+      "updatedAt": 1797484790780
+    },
+    {
+      "id": "seed-hey-ya",
+      "title": "Hey Ya!",
+      "artist": "OutKast",
+      "key": "G",
+      "bpm": 160,
+      "duration": 235,
+      "tags": [
+        "pop",
+        "funk",
+        "crowd-pleaser",
+        "upbeat"
+      ],
+      "techNotes": "Party lights — fast color rotation. House lights up on \"shake it like a Polaroid picture\".",
+      "content": "{title: Hey Ya!}\n{artist: OutKast}\n{key: G}\n{bpm: 160}\n{time: 4/4}\n{duration: 3:55}\n{tags: pop, funk, crowd-pleaser, upbeat}\n{tech_notes: Party lights — fast color rotation. House lights up on \"shake it like a Polaroid picture\".}\n\n{start_of_verse: Verse 1}\n[G]One, two, three, uh!\n[C]My baby don't [D]mess around because she\n[Em]Loves me so and this I [C]know fo' sho'\n[C]But does she [D]really wanna but can't [Em]stand to see me walk\nOut the [C]door\n[G]Don't try to [C]fight the feeling 'cause the\n[D]Thought alone is killing [Em]me right now\n[C]Thank God for [G]Mom and [C]Dad for sticking\n[D]Two together 'cause we [Em]don't know [C]how\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[G]Hey [C]ya! [D]Hey [Em]ya!\n[G]Hey [C]ya! [D]Hey [Em]ya!\n[G]Hey [C]ya! [D]Hey [Em]ya!\n[G]Hey [C]ya! [D]Hey [Em]ya!\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\n[G]You think you've got it, [C]oh you think you've got it\nBut [D]got it just don't get it till there's [Em]nothing at [C]all\n[G]We get together, [C]oh we get together\nBut [D]separate's always better when there's [Em]feelings in[C]volved\n[G]If what they say is [C]\"nothing is forever\"\nThen [D]what makes, then what makes, then [Em]what makes, then\nWhat makes, [C]what makes love the exception?\n{end_of_verse}\n\n{chorus}\n\n{start_of_bridge: Bridge}\n[G]Alright now fellas! (Yeah!)\n[C]Now what's cooler than being cool? (Ice cold!)\n[D]I can't hear ya! I say what's cooler than being cool? (Ice cold!)\n[Em]Alright alright alright alright [C]alright alright alright alright\n{end_of_bridge}\n\n{start_of_verse: Shake it}\n[G]Now ladies! [C]Yeah?\n[D]We're gonna break this thing down in just a few [Em]seconds [C]\nNow don't have me [G]break this thing down for [C]nothing\nNow I wanna [D]see y'all on your baddest be[Em]haviour [C]\n[G]Lend me some [C]sugar, I [D]am your [Em]neighbour [C]\n{end_of_verse}\n\n{start_of_chorus: Shake it}\nAh, [G]shake it, sh-shake it [C]shake it, sh-shake it\n[D]Shake it, sh-shake it [Em]shake it, shake it [C]\n[G]Shake it like a [C]Polaroid [D]pic[Em]ture [C]\n{end_of_chorus}\n\n{chorus}\n",
+      "createdAt": 1797484790780,
+      "updatedAt": 1797484790780
+    },
+    {
+      "id": "seed-hotel-california",
+      "title": "Hotel California",
+      "artist": "Eagles",
+      "key": "Bm",
+      "bpm": 74,
+      "duration": 390,
+      "tags": [
+        "classic-rock",
+        "iconic",
+        "guitar-showcase"
+      ],
+      "techNotes": "Dim lights for intro, slow build. Spotlight on lead guitar for the outro solo. No strobes.",
+      "content": "{title: Hotel California}\n{artist: Eagles}\n{key: Bm}\n{bpm: 74}\n{time: 4/4}\n{duration: 6:30}\n{tags: classic-rock, iconic, guitar-showcase}\n{tech_notes: Dim lights for intro, slow build. Spotlight on lead guitar for the outro solo. No strobes.}\n\n{start_of_verse: Verse 1}\n[Bm]On a dark desert highway, [F#7]cool wind in my hair\n[A]Warm smell of colitas, [E]rising up through the air\n[G]Up ahead in the distance, [D]I saw a shimmering light\n[Em]My head grew heavy and my sight grew dim,\n[F#7]I had to stop for the night\n{end_of_verse}\n\n{start_of_verse: Verse 2}\n[Bm]There she stood in the doorway, [F#7]I heard the mission bell\n[A]And I was thinking to myself, this could be [E]heaven or this could be hell\n[G]Then she lit up a candle, [D]and she showed me the way\n[Em]There were voices down the corridor,\n[F#7]I thought I heard them say\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[G]Welcome to the Hotel Cali[D]fornia\nSuch a [Em]lovely place, such a lovely place, such a [F#7]lovely face\n[G]Plenty of room at the Hotel Cali[D]fornia\nAny [Em]time of year, any time of year, you can [F#7]find it here\n{end_of_chorus}\n\n{start_of_verse: Verse 3}\n[Bm]Her mind is Tiffany-twisted, [F#7]she got the Mercedes bends\n[A]She got a lot of pretty, pretty boys [E]she calls friends\n[G]How they dance in the courtyard, [D]sweet summer sweat\n[Em]Some dance to remember, [F#7]some dance to forget\n{end_of_verse}\n\n{start_of_verse: Verse 4}\n[Bm]So I called up the Captain, [F#7]\"please bring me my wine,\" he said\n[A]\"We haven't had that spirit here since [E]nineteen sixty nine\"\n[G]And still those voices are calling from [D]far away\n[Em]Wake you up in the middle of the night\n[F#7]Just to hear them say\n{end_of_verse}\n\n{chorus}\n\n{start_of_verse: Verse 5}\n[Bm]Mirrors on the ceiling, [F#7]the pink champagne on ice, and she said\n[A]\"We are all just prisoners here, [E]of our own device\"\n[G]And in the master's chambers, [D]they gathered for the feast\n[Em]They stab it with their steely knives but they\n[F#7]Just can't kill the beast\n{end_of_verse}\n\n{start_of_verse: Verse 6}\n[Bm]Last thing I remember, I was [F#7]running for the door\n[A]I had to find the passage back to the [E]place I was before\n[G]\"Relax,\" said the night man, \"we are [D]programmed to receive\n[Em]You can check out any time you like but\n[F#7]You can never leave\"\n{end_of_verse}\n\n{comment: Extended guitar solo outro over Bm-F#7-A-E-G-D-Em-F#7}\n",
+      "createdAt": 1797484790782,
+      "updatedAt": 1797484790782
+    },
+    {
+      "id": "seed-i-m-yours",
+      "title": "I'm Yours",
+      "artist": "Jason Mraz",
+      "key": "B",
+      "bpm": 76,
+      "duration": 243,
+      "tags": [
+        "pop",
+        "acoustic",
+        "feel-good",
+        "singalong"
+      ],
+      "content": "{title: I'm Yours}\n{artist: Jason Mraz}\n{key: B}\n{bpm: 76}\n{time: 4/4}\n{duration: 4:03}\n{tags: pop, acoustic, feel-good, singalong}\n\n{comment: Commonly played in C with capo 4 for B key}\n\n{start_of_verse: Verse 1}\n[C]Well, you done done me and you bet I felt it\nI [G]tried to be chill but you're so hot that I melted\nI [Am]fell right through the cracks, now I'm [F]trying to get back\n{end_of_verse}\n\n{start_of_verse: Verse 2}\n[C]Before the cool done run out I'll be giving it my bestest\nAnd [G]nothing's gonna stop me but divine intervention\nI [Am]reckon it's again my turn to [F]win some or learn some\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nBut [C]I won't hesi[G]tate no more, no [Am]more\nIt cannot [F]wait, I'm yours\n{end_of_chorus}\n\n{start_of_verse: Verse 3}\n[C]Well open up your mind and see like [G]me\nOpen up your plans and damn you're [Am]free\nLook into your heart and you'll find [F]love, love, love, love\n{end_of_verse}\n\n{start_of_verse: Verse 4}\n[C]Listen to the music of the moment people dance and [G]sing\nWe're just one big fami[Am]ly\nAnd it's our God-forsaken right to be [F]loved, loved, loved, loved, [D7]loved\n{end_of_verse}\n\n{chorus}\n\n{start_of_bridge: Bridge}\n[C]I've been spending [G]way too long checking my tongue in the mirror\nAnd [Am]bending over backwards just to [F]try to see it clearer\nBut my [C]breath fogged up the glass\nAnd so I [G]drew a new face and I [Am]laughed\n[F]I guess what I be saying is there ain't no better reason\nTo [C]rid yourself of vanities and just go with the [G]seasons\nIt's [Am]what we aim to do, our [F]name is our virtue\n{end_of_bridge}\n\n{chorus}\n\n{comment: Repeat chorus, scat/vocal jam to fade}\n",
+      "createdAt": 1797484790783,
+      "updatedAt": 1797484790783
+    },
+    {
+      "id": "seed-jolene",
+      "title": "Jolene",
+      "artist": "Dolly Parton",
+      "key": "Am",
+      "bpm": 112,
+      "duration": 162,
+      "tags": [
+        "country",
+        "classic",
+        "acoustic",
+        "singalong"
+      ],
+      "techNotes": "Single warm spot on vocalist. No fills, no color changes. Intimate.",
+      "content": "{title: Jolene}\n{artist: Dolly Parton}\n{key: Am}\n{bpm: 112}\n{time: 4/4}\n{duration: 2:42}\n{tags: country, classic, acoustic, singalong}\n{tech_notes: Single warm spot on vocalist. No fills, no color changes. Intimate.}\n\n{start_of_chorus: Chorus}\n[Am]Jolene, [C]Jolene, Jo[G]lene, Jo[Am]lene\nI'm [G]begging of you [Em]please don't take my [Am]man\n[Am]Jolene, [C]Jolene, Jo[G]lene, Jo[Am]lene\n[G]Please don't take him [Em]just because you [Am]can\n{end_of_chorus}\n\n{start_of_verse: Verse 1}\n[Am]Your beauty is be[C]yond compare\nWith [G]flaming locks of [Am]auburn hair\nWith [G]ivory skin and [Em]eyes of emerald [Am]green\n[Am]Your smile is like a [C]breath of spring\nYour [G]voice is soft like [Am]summer rain\nAnd [G]I cannot com[Em]pete with you, Jo[Am]lene\n{end_of_verse}\n\n{chorus}\n\n{start_of_verse: Verse 2}\n[Am]He talks about you [C]in his sleep\nAnd there's [G]nothing I can [Am]do to keep\nFrom [G]crying when he [Em]calls your name, Jo[Am]lene\n[Am]And I can easily [C]understand\nHow [G]you could easily [Am]take my man\nBut [G]you don't know what he [Em]means to me, Jo[Am]lene\n{end_of_verse}\n\n{chorus}\n\n{start_of_verse: Verse 3}\n[Am]You could have your [C]choice of men\nBut [G]I could never [Am]love again\n[G]He's the only [Em]one for me, Jo[Am]lene\n[Am]I had to have this [C]talk with you\nMy [G]happiness de[Am]pends on you\nAnd what[G]ever you de[Em]cide to do, Jo[Am]lene\n{end_of_verse}\n\n{chorus}\n\n{comment: Repeat chorus to fade}\n",
+      "createdAt": 1797484790783,
+      "updatedAt": 1797484790783
+    },
+    {
+      "id": "seed-knockin-on-heaven-s-door",
+      "title": "Knockin' on Heaven's Door",
+      "artist": "Bob Dylan",
+      "key": "G",
+      "bpm": 69,
+      "duration": 152,
+      "tags": [
+        "folk",
+        "classic",
+        "singalong",
+        "acoustic"
+      ],
+      "techNotes": "Slow fade up from blackout. Warm amber only. House lights for the final singalong round.",
+      "content": "{title: Knockin' on Heaven's Door}\n{artist: Bob Dylan}\n{key: G}\n{bpm: 69}\n{time: 4/4}\n{duration: 2:32}\n{tags: folk, classic, singalong, acoustic}\n{tech_notes: Slow fade up from blackout. Warm amber only. House lights for the final singalong round.}\n\n{start_of_verse: Verse 1}\n[G]Mama, take this [D]badge off of [Am]me [Am]\n[G]I can't [D]use it any[C]more [C]\n[G]It's gettin' [D]dark, too dark to [Am]see [Am]\n[G]I feel I'm [D]knockin' on heaven's [C]door [C]\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[G]Knock, knock, [D]knockin' on heaven's [Am]door [Am]\n[G]Knock, knock, [D]knockin' on heaven's [C]door [C]\n[G]Knock, knock, [D]knockin' on heaven's [Am]door [Am]\n[G]Knock, knock, [D]knockin' on heaven's [C]door [C]\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\n[G]Mama, put my [D]guns in the [Am]ground [Am]\n[G]I can't [D]shoot them any[C]more [C]\n[G]That long black [D]cloud is comin' [Am]down [Am]\n[G]I feel I'm [D]knockin' on heaven's [C]door [C]\n{end_of_verse}\n\n{chorus}\n\n{comment: Repeat chorus to fade, let the crowd sing}\n",
+      "createdAt": 1797484790783,
+      "updatedAt": 1797484790783
+    },
+    {
+      "id": "seed-la-bamba",
+      "title": "La Bamba",
+      "artist": "Ritchie Valens",
+      "key": "C",
+      "bpm": 140,
+      "duration": 127,
+      "tags": [
+        "latin",
+        "rock-n-roll",
+        "classic",
+        "crowd-pleaser"
+      ],
+      "content": "{title: La Bamba}\n{artist: Ritchie Valens}\n{key: C}\n{bpm: 140}\n{time: 4/4}\n{duration: 2:07}\n{tags: latin, rock-n-roll, classic, crowd-pleaser}\n\n{start_of_verse: Verse 1}\n[C]Para bailar la [F]bamba\n[G]Para bailar la [C]bamba se nece[F]sita\nUna poca de [G]gracia\n[C]Una poca de [F]gracia pa' mi pa' [G]ti\nAy arriba y a[C]rriba [F] [G]\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nAy arriba y a[C]rriba, por ti [F]seré\nPor ti se[G]ré, por ti seré\n[C]Yo no soy mari[F]nero [G]\n[C]Yo no soy mari[F]nero, soy capi[G]tán\n[C]Soy capi[F]tán, soy capi[G]tán\n{end_of_chorus}\n\n{start_of_verse: Bamba}\n[C]Bamba, [F]bamba [G]\n[C]Bamba, [F]bamba [G]\n[C]Bamba, [F]bamba [G]\n{end_of_verse}\n\n{start_of_verse: Verse 2}\n[C]Para bailar la [F]bamba\n[G]Para bailar la [C]bamba se nece[F]sita\nUna poca de [G]gracia\n[C]Una poca de [F]gracia pa' mi pa' [G]ti\nAy arriba y a[C]rriba [F] [G]\n{end_of_verse}\n\n{chorus}\n\n{start_of_verse: Bamba}\n[C]Bamba, [F]bamba [G]\n[C]Bamba, [F]bamba [G]\n[C]Bamba, [F]bamba [G]\n{end_of_verse}\n\n{comment: Repeat and build energy, end big on C}\n",
+      "createdAt": 1797484790784,
+      "updatedAt": 1797484790784
+    },
+    {
+      "id": "seed-let-it-be",
+      "title": "Let It Be",
+      "artist": "The Beatles",
+      "key": "C",
+      "bpm": 71,
+      "duration": 243,
+      "tags": [
+        "classic",
+        "ballad",
+        "singalong",
+        "emotional"
+      ],
+      "content": "{title: Let It Be}\n{artist: The Beatles}\n{key: C}\n{bpm: 71}\n{time: 4/4}\n{duration: 4:03}\n{tags: classic, ballad, singalong, emotional}\n\n{start_of_verse: Verse 1}\n[C]When I find myself in [G]times of trouble\n[Am]Mother Mary [F]comes to me\n[C]Speaking words of [G]wisdom, let it [F]be [C]\n[C]And in my hour of [G]darkness\nShe is [Am]standing right in [F]front of me\n[C]Speaking words of [G]wisdom, let it [F]be [C]\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nLet it [Am]be, let it [G]be, let it [F]be, let it [C]be\n[C]Whisper words of [G]wisdom, let it [F]be [C]\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\n[C]And when the broken [G]hearted people\n[Am]Living in the [F]world agree\n[C]There will be an [G]answer, let it [F]be [C]\n[C]For though they may be [G]parted\nThere is [Am]still a chance that [F]they will see\n[C]There will be an [G]answer, let it [F]be [C]\n{end_of_chorus}\n\n{chorus}\n\n{start_of_verse: Verse 3}\n[C]And when the night is [G]cloudy\nThere is [Am]still a light that [F]shines on me\n[C]Shine on until to[G]morrow, let it [F]be [C]\n[C]I wake up to the [G]sound of music\n[Am]Mother Mary [F]comes to me\n[C]Speaking words of [G]wisdom, let it [F]be [C]\n{end_of_verse}\n\n{chorus}\n\n{comment: Repeat chorus to fade}\n",
+      "createdAt": 1797484790785,
+      "updatedAt": 1797484790785
+    },
+    {
+      "id": "seed-livin-on-a-prayer",
+      "title": "Livin' on a Prayer",
+      "artist": "Bon Jovi",
+      "key": "Em",
+      "bpm": 122,
+      "duration": 249,
+      "tags": [
+        "rock",
+        "anthem",
+        "singalong",
+        "crowd-pleaser"
+      ],
+      "techNotes": "Talk box needs DI channel 3. Strobes on the key change. House lights up on final chorus for singalong.",
+      "content": "{title: Livin' on a Prayer}\n{artist: Bon Jovi}\n{key: Em}\n{bpm: 122}\n{time: 4/4}\n{duration: 4:09}\n{tags: rock, anthem, singalong, crowd-pleaser}\n{tech_notes: Talk box needs DI channel 3. Strobes on the key change. House lights up on final chorus for singalong.}\n\n{comment: 24B 🎸🎹🥁🎙️ · Talk box}\n\n{start_of_verse: Verse 1}\n[Em]Tommy used to work on the docks\n[Em]Union's been on strike, he's down on his luck\nIt's [C]tough, [D]so [Em]tough\n[Em]Gina works the diner all day\n[Em]Working for her man, she brings home her pay for\n[C]Love, [D]for [Em]love\n{end_of_verse}\n\n{c: Lead vocals only, band drops out}\n\n{start_of_bridge: Pre-Chorus}\n[C]She says we've got to [D]hold on to what we've [Em]got\nIt [C]doesn't make a [D]difference if we make it or [Em]not\nWe've [C]got each other [D]and that's a lot for\n[Em]Love, we'll [C]give it a [D]shot\n{end_of_bridge}\n\n{start_of_chorus: Chorus}\n[Em]Woah, we're [C]half way [D]there\n[Em]{soh}Woah, [C]livin' on a [D]prayer{eoh}\n[Em]Take my [C]hand, we'll [D]make it I swear\n[Em]Woah, [C]livin' on a [D]prayer\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\n[Em]Tommy's got his six string in hock\n[Em]Now he's holding in what he used to make it talk so\n[C]Tough, [D]it's [Em]tough\n[Em]Gina dreams of running away\n[Em]When she cries in the night Tommy whispers, baby it's\n[C]O[D]K, some[Em]day\n{end_of_verse}\n\n{start_of_bridge: Pre-Chorus}\n[C]We've got to [D]hold on to what we've [Em]got\nIt [C]doesn't make a [D]difference if we make it or [Em]not\nWe've [C]got each other [D]and that's a lot for\n[Em]Love, we'll [C]give it a [D]shot\n{end_of_bridge}\n\n{chorus}\n\n{comment: Key change up a half step for final chorus — Em to Fm}\n\n{start_of_chorus: Final Chorus}\n[Fm]Woah, we're [Db]half way [Eb]there\n[Fm]Woah, [Db]livin' on a [Eb]prayer\n[Fm]Take my [Db]hand, we'll [Eb]make it I swear\n[Fm]Woah, [Db]livin' on a [Eb]prayer\n{end_of_chorus}\n",
+      "createdAt": 1797484790786,
+      "updatedAt": 1797484790786
+    },
+    {
+      "id": "seed-mr-brightside",
+      "title": "Mr. Brightside",
+      "artist": "The Killers",
+      "key": "Db",
+      "bpm": 148,
+      "duration": 222,
+      "tags": [
+        "indie-rock",
+        "anthem",
+        "crowd-pleaser",
+        "2000s"
+      ],
+      "techNotes": "Full house lights on chorus — everyone knows this one. Fast color chase during verses.",
+      "content": "{title: Mr. Brightside}\n{artist: The Killers}\n{key: Db}\n{bpm: 148}\n{time: 4/4}\n{duration: 3:42}\n{tags: indie-rock, anthem, crowd-pleaser, 2000s}\n{tech_notes: Full house lights on chorus — everyone knows this one. Fast color chase during verses.}\n\n{start_of_verse: Verse 1}\n[D]Coming out of my cage and I've been doing just [D]fine\nGotta gotta be down because I want it [D]all\n[D]It started out with a kiss, how did it end up like [D]this?\nIt was only a kiss, it was only a [D]kiss\n{end_of_verse}\n\n{start_of_verse: Verse 2}\n[D]Now I'm falling asleep and she's calling a [Bm]cab\nWhile he's having a smoke and she's taking a [G]drag\nNow they're going to bed and my stomach is [A]sick\nAnd it's all in my head but she's touching his\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[D]Chest now, he takes off her [Bm]dress now\nLet me [G]go [A]\n[D]And I just can't look, it's [Bm]killing me\nAnd [G]taking con[A]trol\n{end_of_chorus}\n\n{start_of_bridge: Bridge}\n[G]Jealousy, [A]turning saints [Bm]into the sea\n[G]Swimming through [A]sick lulla[Bm]bies\n[G]Choking on your [A]ali[D]bis\nBut it's just the [G]price I [A]pay\n[Bm]Destiny is calling me\n[G]Open up my [A]eager [D]eyes\n'Cause [G]I'm Mr. [A]Brightside\n{end_of_bridge}\n\n{start_of_verse: Verse 3}\n[D]I'm coming out of my cage and I've been doing just [D]fine\nGotta gotta be down because I want it [D]all\n[D]It started out with a kiss, how did it end up like [D]this?\nIt was only a kiss, it was only a [D]kiss\n{end_of_verse}\n\n{start_of_verse: Verse 4}\n[D]Now I'm falling asleep and she's calling a [Bm]cab\nWhile he's having a smoke and she's taking a [G]drag\nNow they're going to bed and my stomach is [A]sick\nAnd it's all in my head but she's touching his\n{end_of_verse}\n\n{chorus}\n\n{start_of_bridge: Bridge}\n[G]Jealousy, [A]turning saints [Bm]into the sea\n[G]Swimming through [A]sick lulla[Bm]bies\n[G]Choking on your [A]ali[D]bis\nBut it's just the [G]price I [A]pay\n[Bm]Destiny is calling me\n[G]Open up my [A]eager [D]eyes\n'Cause [G]I'm Mr. [A]Bright[D]side\n{end_of_bridge}\n",
+      "createdAt": 1797484790787,
+      "updatedAt": 1797484790787
+    },
+    {
+      "id": "seed-no-woman-no-cry",
+      "title": "No Woman No Cry",
+      "artist": "Bob Marley & The Wailers",
+      "key": "C",
+      "bpm": 78,
+      "duration": 428,
+      "tags": [
+        "reggae",
+        "classic",
+        "live-staple"
+      ],
+      "notes": "Play the live version feel. Bass walkdown on G/B is essential.",
+      "content": "{title: No Woman No Cry}\n{artist: Bob Marley & The Wailers}\n{key: C}\n{bpm: 78}\n{time: 4/4}\n{duration: 7:08}\n{tags: reggae, classic, live-staple}\n{notes: Play the live version feel. Bass walkdown on G/B is essential.}\n\n{start_of_chorus: Chorus}\n[C]No [G/B]woman, no [Am]cry [F]\n[C]No [G/B]woman, no [Am]cry [F]\n{end_of_chorus}\n\n{comment: \"Said, said, said...\" transitions into verse}\n\n{start_of_verse: Verse 1}\n[C]Said, [G/B]I remember [Am]when we used to [F]sit\n[C]In the government [G/B]yard in [Am]Trenchtown [F]\n[C]Oba, ob[G/B]serving the [Am]hypocrites [F]\n[C]As they would [G/B]mingle with the [Am]good people we [F]meet\n\n[C]Good friends we [G/B]have, oh [Am]good friends we've [F]lost\n[C]Along the [G/B]way [Am] [F]\n[C]In this great [G/B]future, you [Am]can't forget your [F]past\n[C]So dry your [G/B]tears, I [Am]say [F]\n{end_of_verse}\n\n{chorus}\n\n{start_of_verse: Verse 2}\n[C]Said, [G/B]I remember [Am]when we used to [F]sit\n[C]In the government [G/B]yard in [Am]Trenchtown [F]\n[C]And then Georgie [G/B]would make the [Am]fire light [F]\n[C]As it was [G/B]log wood [Am]burnin' through the [F]night\n\n[C]Then we would [G/B]cook corn[Am]meal porridge [F]\n[C]Of which I'll [G/B]share with [Am]you [F]\n[C]My feet is [G/B]my only [Am]carriage [F]\n[C]So I've got to [G/B]push on [Am]through, oh while I'm [F]gone\n{end_of_verse}\n\n{start_of_bridge: Everything's Gonna Be Alright}\n[C]Everything's [G/B]gonna be all [Am]right [F]\n[C]Everything's [G/B]gonna be all [Am]right [F]\n[C]Everything's [G/B]gonna be all [Am]right [Fm]\n[C]Everything's [G/B]gonna be all [Am]right [Fm]\n{end_of_bridge}\n\n{comment: Build intensity on repeats, Fm adds darker flavor}\n\n{chorus}\n\n{start_of_note: Arrangement}\nOutro: repeat chorus progression, gradual fade.\nLet the last \"no woman no cry\" ring out and decay naturally.\n{end_of_note}\n\n{start_of_tab: Intro Picking, for=guitar}\ne|----0---------0-------0---------0-----|\nB|----1---1-----1-------1---1-----1-----|\nG|----0---0-----0-------2---2-----2-----|\nD|----2---2-----0-------2---2-----3-----|\nA|--3---3-----2---2---0---0-------------|\nE|----------------------------------------|\n    C         G/B       Am        F\n{end_of_tab}\n",
+      "createdAt": 1797484790790,
+      "updatedAt": 1797484790790
+    },
+    {
+      "id": "seed-proud-mary",
+      "title": "Proud Mary",
+      "artist": "Creedence Clearwater Revival",
+      "key": "D",
+      "bpm": 130,
+      "duration": 187,
+      "tags": [
+        "classic-rock",
+        "crowd-pleaser",
+        "upbeat",
+        "closer"
+      ],
+      "techNotes": "Starts slow — blue wash. When tempo doubles, full stage blast and strobes. Sound: watch gain on the tempo change.",
+      "content": "{title: Proud Mary}\n{artist: Creedence Clearwater Revival}\n{key: D}\n{bpm: 130}\n{time: 4/4}\n{duration: 3:07}\n{tags: classic-rock, crowd-pleaser, upbeat, closer}\n{tech_notes: Starts slow — blue wash. When tempo doubles, full stage blast and strobes. Sound: watch gain on the tempo change.}\n\n{start_of_verse: Verse 1}\n[D]Left a good job in the city\n[D]Workin' for the man every night and day\n[D]And I never lost one minute of sleepin'\n[D]Worryin' 'bout the way things might have been\n{end_of_verse}\n\n{start_of_bridge: Pre-Chorus}\n[A]Big wheel keep on turnin'\n[Bm]Proud Mary keep on burnin'\n{end_of_bridge}\n\n{start_of_chorus: Chorus}\n[D]Rollin', rollin', rollin' on the river\n[D]Rollin', rollin', rollin' on the river\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\n[D]Cleaned a lot of plates in Memphis\n[D]Pumped a lot of 'pane down in New Orleans\n[D]But I never saw the good side of the city\n[D]'Til I hitched a ride on a river boat queen\n{end_of_verse}\n\n{start_of_bridge: Pre-Chorus}\n[A]Big wheel keep on turnin'\n[Bm]Proud Mary keep on burnin'\n{end_of_bridge}\n\n{chorus}\n\n{start_of_verse: Verse 3}\n[D]If you come down to the river\n[D]Bet you gonna find some people who live\n[D]You don't have to worry 'cause you have no money\n[D]People on the river are happy to give\n{end_of_verse}\n\n{start_of_bridge: Pre-Chorus}\n[A]Big wheel keep on turnin'\n[Bm]Proud Mary keep on burnin'\n{end_of_bridge}\n\n{chorus}\n\n{comment: Repeat chorus, build energy to end}\n",
+      "createdAt": 1797484790791,
+      "updatedAt": 1797484790791
+    },
+    {
+      "id": "seed-redemption-song",
+      "title": "Redemption Song",
+      "artist": "Bob Marley & The Wailers",
+      "key": "G",
+      "bpm": 66,
+      "duration": 228,
+      "tags": [
+        "reggae",
+        "acoustic",
+        "folk"
+      ],
+      "notes": "Acoustic guitar only. Fingerpicked intro, strummed verses. Keep it sparse and raw.",
+      "content": "{title: Redemption Song}\n{artist: Bob Marley & The Wailers}\n{key: G}\n{bpm: 66}\n{time: 4/4}\n{duration: 3:48}\n{tags: reggae, acoustic, folk}\n{notes: Acoustic guitar only. Fingerpicked intro, strummed verses. Keep it sparse and raw.}\n\n{start_of_verse: Verse 1}\n[G]Old pirates, yes, they [Em]rob I\n[C]Sold I to the [G/B]merchant [Am]ships\n[G]Minutes after they [Em]took I\n[C]From the [G/B]bottomless [Am]pit\n[G]But my hand was made [Em]strong\n[C]By the hand [G/B]of the Al[Am]mighty\n[G]We forward in this [Em]generation\n[C]Triumphant[D]ly\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nWon't you [G]help to [C]sing [D]\nThese [G]songs of [C]free[D]dom?\n'Cause [G]all I [C]ever [D]have\n[G]Redemption [C]songs [D]\n[G]Redemption [C]songs [D]\n{end_of_chorus}\n\n{comment: Guitar break: | Em | Em | C | D | x2}\n\n{start_of_verse: Verse 2}\n[G]Emancipate yourselves from [Em]mental slavery\n[C]None but our[G/B]selves can [Am]free our minds\n[G]Have no fear for [Em]atomic energy\n[C]'Cause none of [G/B]them can stop the [D]time\n[G]How long shall they [Em]kill our prophets\n[C]While we [G/B]stand aside and [Am]look?\n[G]Some say it's just a [Em]part of it\n[C]We've got to [G/B]fulfill the [D]book\n{end_of_verse}\n\n{chorus}\n\n{comment: Guitar break: | Em | Em | C | D | x2}\n\n{start_of_verse: Verse 3}\n[G]Emancipate yourselves from [Em]mental slavery\n[C]None but our[G/B]selves can [Am]free our minds\n[G]Have no fear for [Em]atomic energy\n[C]'Cause none of [G/B]them can stop the [D]time\n[G]How long shall they [Em]kill our prophets\n[C]While we [G/B]stand aside and [Am]look?\n[G]Yes, some say it's just a [Em]part of it\n[C]We've got to [G/B]fulfill the [D]book\n{end_of_verse}\n\n{start_of_chorus: Final Chorus}\nWon't you [G]help to [C]sing [D]\nThese [G]songs of [C]free[D]dom?\n'Cause [G]all I [C]ever [D]have\n[G]Redemption [C]songs [D]\n[G]Redemption [C]songs [D]\n[Em]Redemption [C]songs [D]\n{end_of_chorus}\n\n{start_of_note: Arrangement}\nOutro resolves on Am6 — the added F# gives it a bittersweet ending.\nLet the last chord ring. No rush.\n{end_of_note}\n\n{start_of_tab: Intro, for=guitar}\ne|---3--------3---|---0--------0---|\nB|---3--------3---|---0--------0---|\nG|---0--------0---|---0--------0---|\nD|---0--------0---|---2--------2---|\nA|---2--------x---|---2--------2---|\nE|---3--------3---|---0--------0---|\n     G                Em\n\ne|---0--------0---|---0--------0---|\nB|---1--------1---|---1--------1---|\nG|---0--------0---|---2--------2---|\nD|---2--------2---|---2--------2---|\nA|---3--------2---|---0--------0---|\nE|----------------|----------------|\n     C       G/B       Am\n{end_of_tab}\n",
+      "createdAt": 1797484790795,
+      "updatedAt": 1797484790795
+    },
+    {
+      "id": "seed-riptide",
+      "title": "Riptide",
+      "artist": "Vance Joy",
+      "key": "Db",
+      "bpm": 102,
+      "duration": 204,
+      "tags": [
+        "indie-pop",
+        "acoustic",
+        "feel-good",
+        "singalong"
+      ],
+      "content": "{title: Riptide}\n{artist: Vance Joy}\n{key: Db}\n{bpm: 102}\n{time: 4/4}\n{duration: 3:24}\n{tags: indie-pop, acoustic, feel-good, singalong}\n\n{comment: Capo 1, play Am-G-C}\n\n{start_of_verse: Verse 1}\n[Am]I was scared of [G]dentists and the [C]dark\n[Am]I was scared of [G]pretty girls and [C]starting conversations\n[Am]Oh, all my [G]friends are turning [C]green\n[Am]You're the magi[G]cian's assistant [C]in their dream\n{end_of_verse}\n\n{start_of_bridge: Pre-Chorus}\n[Am]Ah [G]ooh, [C]ah ooh, and they [Am]come un[G]stuck [C]\n{end_of_bridge}\n\n{start_of_chorus: Chorus}\n[Am]Lady, [G]running down to the [C]riptide\nTaken away to the [Am]dark side\n[G]I wanna be your [C]left hand man\nI [Am]love you [G]when you're singing that [C]song and\nI got a lump in my [Am]throat 'cause\n[G]You're gonna sing the [C]words wrong\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\n[Am]There's this movie [G]that I think you'll [C]like\n[Am]This guy decides to [G]quit his job and [C]heads to New York City\n[Am]This cowboy's [G]running from him[C]self\n[Am]And she's been [G]living on the [C]highest shelf\n{end_of_verse}\n\n{start_of_bridge: Pre-Chorus}\n[Am]Ah [G]ooh, [C]ah ooh, and they [Am]come un[G]stuck [C]\n{end_of_bridge}\n\n{chorus}\n\n{start_of_bridge: Bridge}\n[Am]I just wanna, I just wanna [G]know\n[C]If you're gonna, if you're gonna [F]stay\n[Am]I just gotta, I just gotta [G]know\n[C]I can't have it, I can't have it [F]any other way\n{end_of_bridge}\n\n{chorus}\n\n{comment: Repeat chorus to end}\n",
+      "createdAt": 1797484790796,
+      "updatedAt": 1797484790796
+    },
+    {
+      "id": "seed-should-i-stay-or-should-i-go",
+      "title": "Should I Stay or Should I Go",
+      "artist": "The Clash",
+      "key": "D",
+      "bpm": 114,
+      "duration": 186,
+      "tags": [
+        "punk",
+        "rock",
+        "crowd-pleaser",
+        "upbeat"
+      ],
+      "content": "{title: Should I Stay or Should I Go}\n{artist: The Clash}\n{key: D}\n{bpm: 114}\n{time: 4/4}\n{duration: 3:06}\n{tags: punk, rock, crowd-pleaser, upbeat}\n\n{start_of_verse: Verse 1}\n[D]Darlin' you got to let me know\n[G]Should I stay or should I [D]go\n[D]If you say that you are mine\n[G]I'll be here 'til the end of [D]time\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nSo you [A]got to let me [G]know\n[D]Should I stay or should I [D]go\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\n[D]It's always tease, tease, tease\n[G]You're happy when I'm on my [D]knees\n[D]One day it's fine and next it's black\n[G]So if you want me off your [D]back\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nWell come [A]on and let me [G]know\n[D]Should I stay or should I [D]go\n{end_of_chorus}\n\n{start_of_bridge: Bridge}\n[D]Should I stay or should I [G]go now [D]\n[D]Should I stay or should I [G]go now [D]\n[D]If I go there will be [A]trouble\n[D]And if I stay it will be [G]double\nSo come [A]on and let me [G]know\n{end_of_bridge}\n\n{start_of_verse: Verse 3}\n[D]This indecision's bugging me\n[G]If you don't want me set me [D]free\n[D]Exactly whom I'm supposed to be\n[G]Don't you know which clothes even [D]fit me\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nCome on [A]and let me [G]know\n[D]Should I cool it or should I [D]blow\n{end_of_chorus}\n\n{start_of_bridge: Bridge}\n[D]Should I stay or should I [G]go now [D]\n[D]Should I stay or should I [G]go now [D]\n[D]If I go there will be [A]trouble\n[D]And if I stay it will be [G]double\nSo you [A]gotta let me [G]know\n[D]Should I stay or should I [D]go\n{end_of_bridge}\n",
+      "createdAt": 1797484790812,
+      "updatedAt": 1797484790812
+    },
+    {
+      "id": "seed-smoke-on-the-water",
+      "title": "Smoke on the Water",
+      "artist": "Deep Purple",
+      "key": "Gm",
+      "bpm": 112,
+      "duration": 340,
+      "tags": [
+        "classic-rock",
+        "iconic-riff",
+        "crowd-pleaser"
+      ],
+      "techNotes": "Red wash on stage during riff. Fog machine on the organ solo. Cut fog before last chorus.",
+      "content": "{title: Smoke on the Water}\n{artist: Deep Purple}\n{key: Gm}\n{bpm: 112}\n{time: 4/4}\n{duration: 5:40}\n{tags: classic-rock, iconic-riff, crowd-pleaser}\n{tech_notes: Red wash on stage during riff. Fog machine on the organ solo. Cut fog before last chorus.}\n\n{comment: 21B 🎸🎹🥁 · Overdrive on}\n\n{start_of_tab: The riff, for=guitar}\ne|-----------------|-----------------|\nB|-----------------|-----------------|\nG|--0--3--5--------|--0--3--6--5-----|\nD|--0--3--5--------|--0--3--6--5-----|\n{end_of_tab}\n\n{start_of_note: Brass, for=trumpet}\nStabs on beats 2 and 4 from bar 9, fall off on the last chorus.\n{end_of_note}\n\n{start_of_note: Organ, for=keys}\nHammond doubles the riff from bar 5. Leslie fast on the chorus.\n{end_of_note}\n\n{start_of_verse: Verse 1}\n[Gm]We all came out to Montreux\nOn the [F]Lake Geneva [Gm]shoreline\n[Gm]To make records with a mobile\n[F]We didn't have much [Gm]time\n[Gm]Frank Zappa and the Mothers\nWere [F]at the best place a[Gm]round\n[Gm]But some stupid with a flare gun\n[F]Burned the place to the [Gm]ground\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[C]Smoke on the [Ab]water, [Gm]a fire in the sky\n[C]{soh}Smoke on the [Ab]water{eoh} [Gm]\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\n[Gm]They burned down the gambling house\nIt [F]died with an awful [Gm]sound\n[Gm]Funky Claude was running in and out\n[F]Pulling kids out the [Gm]ground\n[Gm]When it all was over\nWe [F]had to find another [Gm]place\n[Gm]But Swiss time was running out\nIt [F]seemed that we would lose the [Gm]race\n{end_of_verse}\n\n{chorus}\n\n{c: Bass and drums only for 4 bars ↘}\n\n{start_of_verse: Verse 3}\n[Gm]We ended up at the Grand Hotel\nIt was [F]empty, cold and [Gm]bare\n[Gm]But with the Rolling truck Stones thing just outside\n[F]Making our music [Gm]there\n[Gm]With a few red lights, a few old beds\nWe [F]made a place to [Gm]sweat\n[Gm]No matter what we get out of this\nI [F]know, I know we'll never for[Gm]get\n{end_of_verse}\n\n{chorus}\n\n{comment: Guitar solo over verse chords, then repeat chorus to end}\n",
+      "createdAt": 1797484790813,
+      "updatedAt": 1797484790813
+    },
+    {
+      "id": "seed-stand-by-me",
+      "title": "Stand By Me",
+      "artist": "Ben E. King",
+      "key": "A",
+      "bpm": 120,
+      "duration": 178,
+      "tags": [
+        "classic",
+        "soul",
+        "singalong",
+        "ballad"
+      ],
+      "content": "{title: Stand By Me}\n{artist: Ben E. King}\n{key: A}\n{bpm: 120}\n{time: 4/4}\n{duration: 2:58}\n{tags: classic, soul, singalong, ballad}\n\n{start_of_verse: Verse 1}\nWhen the [A]night has come\n[F#m]And the land is dark\nAnd the [D]moon is the [E]only light we'll [A]see\nNo I [A]won't be afraid\nOh I [F#m]won't be afraid\nJust as [D]long as you [E]stand, stand by [A]me\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nSo [A]darlin', darlin', stand by me\nOh [F#m]stand by me\nOh [D]stand, [E]stand by me, [A]stand by me\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\nIf the [A]sky that we look upon\n[F#m]Should tumble and fall\nOr the [D]mountain should [E]crumble to the [A]sea\nI won't [A]cry, I won't cry\nNo I [F#m]won't shed a tear\nJust as [D]long as you [E]stand, stand by [A]me\n{end_of_verse}\n\n{chorus}\n\n{comment: Instrumental break over verse chords}\n\n{chorus}\n\n{comment: Repeat chorus to fade}\n",
+      "createdAt": 1797484790814,
+      "updatedAt": 1797484790814
+    },
+    {
+      "id": "seed-sultans-of-swing",
+      "title": "Sultans of Swing",
+      "artist": "Dire Straits",
+      "key": "Dm",
+      "bpm": 148,
+      "duration": 348,
+      "tags": [
+        "classic-rock",
+        "guitar-showcase",
+        "iconic-riff"
+      ],
+      "techNotes": "Spotlight follows lead guitar. Tight solo spot for the outro. Keep stage dark during fingerpicking intro.",
+      "content": "{title: Sultans of Swing}\n{artist: Dire Straits}\n{key: Dm}\n{bpm: 148}\n{time: 4/4}\n{duration: 5:48}\n{tags: classic-rock, guitar-showcase, iconic-riff}\n{tech_notes: Spotlight follows lead guitar. Tight solo spot for the outro. Keep stage dark during fingerpicking intro.}\n\n{start_of_verse: Verse 1}\n[Dm]You get a shiver in the dark\nIt's been [C]raining in the [Bb]park but mean[A]time\n[Dm]South of the river you [C]stop and you [Bb]hold every[A]thing\nA [F]band is blowing Dixie [C]double four time\n[Bb]You feel alright when you hear that music [Dm]ring [Bb] [C]\n{end_of_verse}\n\n{start_of_verse: Verse 2}\n[Dm]Well now you step inside but you [C]don't see [Bb]too many [A]faces\n[Dm]Coming in out of the [C]rain they hear the [Bb]jazz go [A]down\n[F]Competition in other [C]places\n[Bb]But the horns, they blowin' that [Dm]sound [Bb] [C]\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nWay on [Bb]down south, [C]way on [Bb]down south\n[C]London [Dm]town [Bb] [C]\n{end_of_chorus}\n\n{start_of_verse: Verse 3}\n[Dm]Check out Guitar George, he [C]knows all the [Bb]chords [A]\n[Dm]Mind, he's strictly rhythm, he [C]doesn't wanna make it [Bb]cry or [A]sing\n[F]Then an old guitar is [C]all he can afford\n[Bb]When he gets up under the lights to play his [Dm]thing [Bb] [C]\n{end_of_verse}\n\n{start_of_verse: Verse 4}\n[Dm]And Harry doesn't [C]mind if he [Bb]doesn't make the [A]scene\n[Dm]He's got a day time [C]job, he's doing al[Bb]right [A]\n[F]He can play the honky tonk like [C]anything\n[Bb]Savin' it up for Friday [Dm]night [Bb] [C]\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nWith the [Bb]Sultans, [C]with the [Bb]Sultans of [C]Swing [Dm] [Bb] [C]\n{end_of_chorus}\n\n{comment: Guitar solo over verse chords — the highlight of the song}\n\n{start_of_verse: Verse 5}\n[Dm]And a crowd of young boys, they're [C]foolin' a[Bb]round in the [A]corner\n[Dm]Drunk and dressed in their [C]best brown baggies [Bb]and their platform [A]soles\n[F]They don't give a damn about [C]any trumpet playin' band\n[Bb]It ain't what they call rock and [Dm]roll [Bb] [C]\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nAnd the [Bb]Sultans, [C]yeah the [Bb]Sultans are [C]playing [Dm]Creole [Bb] [C]\n{end_of_chorus}\n",
+      "createdAt": 1797484790815,
+      "updatedAt": 1797484790815
+    },
+    {
+      "id": "seed-summer-of-69",
+      "title": "Summer of '69",
+      "artist": "Bryan Adams",
+      "key": "D",
+      "bpm": 138,
+      "duration": 215,
+      "tags": [
+        "rock",
+        "classic",
+        "crowd-pleaser",
+        "upbeat"
+      ],
+      "content": "{title: Summer of '69}\n{artist: Bryan Adams}\n{key: D}\n{bpm: 138}\n{time: 4/4}\n{duration: 3:35}\n{tags: rock, classic, crowd-pleaser, upbeat}\n\n{start_of_verse: Verse 1}\n[D]I got my first real six-string\n[A]Bought it at the five-and-dime\n[D]Played it 'til my fingers bled\n[A]Was the summer of '69\n{end_of_verse}\n\n{start_of_verse: Verse 2}\n[D]Me and some guys from school\n[A]Had a band and we tried real hard\n[D]Jimmy quit, Jody got married\n[A]I should've known we'd never get far\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[Bm]Oh, when I [A]look back now\n[D]That summer seemed to [G]last forever\n[Bm]And if I [A]had the choice\n[D]Yeah, I'd always [G]wanna be there\n[Bm]Those were the [A]best days of my [D]life [A]\n{end_of_chorus}\n\n{start_of_verse: Verse 3}\n[D]Ain't no use in complainin'\n[A]When you've got a job to do\n[D]Spent my evenings down at the drive-in\n[A]And that's when I met you, yeah\n{end_of_verse}\n\n{chorus}\n\n{start_of_bridge: Bridge}\n[F]Man we were [Bb]killin' time\nWe were [C]young and restless, we [Bb]needed to unwind\n[F]I guess [Bb]nothin' can last for[C]ever, forever, no!\n{end_of_bridge}\n\n{start_of_verse: Verse 4}\n[D]And now the times are changin'\n[A]Look at everything that's come and gone\n[D]Sometimes when I play that old six-string\n[A]I think about you, wonder what went wrong\n{end_of_verse}\n\n{chorus}\n\n{comment: End on big D chord, let it ring}\n",
+      "createdAt": 1797484790816,
+      "updatedAt": 1797484790816
+    },
+    {
+      "id": "seed-sweet-child-o-mine",
+      "title": "Sweet Child O' Mine",
+      "artist": "Guns N' Roses",
+      "key": "D",
+      "bpm": 122,
+      "duration": 356,
+      "tags": [
+        "rock",
+        "classic",
+        "iconic-riff",
+        "crowd-pleaser"
+      ],
+      "techNotes": "Spotlight on guitar for intro riff. Full stage lights on verse entry. Big reverb on vocals for chorus.",
+      "content": "{title: Sweet Child O' Mine}\n{artist: Guns N' Roses}\n{key: D}\n{bpm: 122}\n{time: 4/4}\n{duration: 5:56}\n{tags: rock, classic, iconic-riff, crowd-pleaser}\n{tech_notes: Spotlight on guitar for intro riff. Full stage lights on verse entry. Big reverb on vocals for chorus.}\n\n{comment: Iconic intro riff over D chord}\n\n{start_of_verse: Verse 1}\n[D]She's got a smile that it seems to me\nRe[C]minds me of childhood memories\nWhere [G]everything was as fresh\nAs the [D]bright blue sky\n[D]Now and then when I see her face\nShe [C]takes me away to that special place\nAnd if I [G]stared too long\nI'd probably [D]break down and cry\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[A]Oh, oh, oh [C]sweet child o' [D]mine\n[A]Oh, oh, oh, oh [C]sweet love o' [D]mine\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\n[D]She's got eyes of the bluest skies\nAs [C]if they thought of rain\nI'd [G]hate to look into those eyes\nAnd [D]see an ounce of pain\n[D]Her hair reminds me of a warm safe place\nWhere [C]as a child I'd hide\nAnd [G]pray for the thunder and the rain\nTo [D]quietly pass me by\n{end_of_verse}\n\n{chorus}\n\n{start_of_bridge: Bridge}\n[Em] [C] [B7] [Am]\n[Em] [C] [B7] [Am]\n{end_of_bridge}\n\n{start_of_verse: Outro}\n[E5]Where do we go? Where do we go now?\n[G5]Where do we go?\n[A5] [C5] [D5]\n[E5]Where do we go now?\n{end_of_verse}\n\n{comment: Repeat outro, build intensity}\n",
+      "createdAt": 1797484790817,
+      "updatedAt": 1797484790817
+    },
+    {
+      "id": "seed-sweet-home-alabama",
+      "title": "Sweet Home Alabama",
+      "artist": "Lynyrd Skynyrd",
+      "key": "G",
+      "bpm": 100,
+      "duration": 283,
+      "tags": [
+        "southern-rock",
+        "classic",
+        "crowd-pleaser",
+        "anthem"
+      ],
+      "content": "{title: Sweet Home Alabama}\n{artist: Lynyrd Skynyrd}\n{key: G}\n{bpm: 100}\n{time: 4/4}\n{duration: 4:43}\n{tags: southern-rock, classic, crowd-pleaser, anthem}\n\n{start_of_verse: Intro / Riff}\n[D] [C] [G]\n[D] [C] [G]\n{end_of_verse}\n\n{start_of_verse: Verse 1}\n[D]Big [C]wheels keep on [G]turning\n[D]Carry me [C]home to see my [G]kin\n[D]Singing [C]songs about the [G]southland\n[D]I miss ole [C]'Bamy once [G]again, and I think it's a sin, yes\n{end_of_verse}\n\n{start_of_verse: Verse 2}\n[D]Well I heard Mister [C]Young sing a[G]bout her\n[D]Well I heard ole [C]Neil put her [G]down\n[D]Well I hope Neil [C]Young will re[G]member\n[D]A southern [C]man don't need him a[G]round anyhow\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[D]Sweet [C]home Ala[G]bama\n[D]Where the [C]skies are so [G]blue\n[D]Sweet [C]home Ala[G]bama\n[D]Lord, I'm [C]coming home to [G]you\n{end_of_chorus}\n\n{start_of_verse: Verse 3}\n[D]In Birming[C]ham they love the [G]Gov'nor, boo boo boo\n[D]Now we all [C]did what we could [G]do\n[D]Now Water[C]gate does not [G]bother me\n[D]Does your [C]conscience bother [G]you? Tell the truth\n{end_of_verse}\n\n{chorus}\n\n{start_of_verse: Verse 4}\n[D]Now Muscle [C]Shoals has got the [G]Swampers\n[D]And they've been [C]known to pick a song or [G]two\n[D]Lord they [C]get me off [G]so much\n[D]They pick me [C]up when I'm feeling [G]blue, now how about you?\n{end_of_verse}\n\n{chorus}\n\n{comment: Repeat chorus and solo over D-C-G to fade}\n",
+      "createdAt": 1797484790817,
+      "updatedAt": 1797484790817
+    },
+    {
+      "id": "seed-take-me-home-country-roads",
+      "title": "Take Me Home, Country Roads",
+      "artist": "John Denver",
+      "key": "A",
+      "bpm": 82,
+      "duration": 197,
+      "tags": [
+        "country",
+        "folk",
+        "singalong",
+        "anthem"
+      ],
+      "content": "{title: Take Me Home, Country Roads}\n{artist: John Denver}\n{key: A}\n{bpm: 82}\n{time: 4/4}\n{duration: 3:17}\n{tags: country, folk, singalong, anthem}\n\n{start_of_verse: Verse 1}\n[A]Almost heaven, [F#m]West Virginia\n[E]Blue Ridge Mountains, [D]Shenandoah [A]River\n[A]Life is old there, [F#m]older than the trees\n[E]Younger than the mountains, [D]growin' like a [A]breeze\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[A]Country roads, take me [E]home\nTo the [F#m]place I be[D]long\nWest Vir[A]ginia, mountain [E]mama\nTake me [D]home, country [A]roads\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\n[A]All my memories [F#m]gather 'round her\n[E]Miner's lady, [D]stranger to blue [A]water\n[A]Dark and dusty, [F#m]painted on the sky\n[E]Misty taste of moonshine, [D]teardrop in my [A]eye\n{end_of_verse}\n\n{chorus}\n\n{start_of_bridge: Bridge}\n[F#m]I hear her [E]voice, in the [A]mornin' hour she calls me\nThe [D]radio re[A]minds me of my [E]home far away\nAnd [F#m]drivin' down the [G]road I get a [D]feelin'\nThat I [A]should have been home [E]yesterday, yester[E7]day\n{end_of_bridge}\n\n{chorus}\n\n{start_of_chorus: Outro}\nTake me [E]home, down country [A]roads\nTake me [E]home, down country [A]roads\n{end_of_chorus}\n",
+      "createdAt": 1797484790818,
+      "updatedAt": 1797484790818
+    },
+    {
+      "id": "seed-three-little-birds",
+      "title": "Three Little Birds",
+      "artist": "Bob Marley & The Wailers",
+      "key": "A",
+      "bpm": 74,
+      "duration": 178,
+      "tags": [
+        "reggae",
+        "classic",
+        "feel-good",
+        "opener"
+      ],
+      "notes": "Only 3 chords. Reggae off-beat strum is everything — mute on 1 and 3, strum on the and of 2 and 4.",
+      "content": "{title: Three Little Birds}\n{artist: Bob Marley & The Wailers}\n{key: A}\n{bpm: 74}\n{time: 4/4}\n{duration: 2:58}\n{tags: reggae, classic, feel-good, opener}\n{notes: Only 3 chords. Reggae off-beat strum is everything — mute on 1 and 3, strum on the and of 2 and 4.}\n\n{start_of_chorus: Chorus}\n[A]Don't worry about a thing\n[D]'Cause every little thing gonna [A]be all right\n[A]Singin' don't worry about a thing\n[D]'Cause every little thing gonna [A]be all right\n{end_of_chorus}\n\n{start_of_verse: Verse}\n[A]Rise up this mornin', smiled with the [E]risin' sun\n[A]Three little birds pitch by [D]my doorstep\n[A]Singin' sweet songs of [E]melodies pure and true\n[D]Sayin', \"This is my message to [A]you-ou-ou\"\n{end_of_verse}\n\n{chorus}\n\n{start_of_verse: Verse}\n[A]Rise up this mornin', smiled with the [E]risin' sun\n[A]Three little birds pitch by [D]my doorstep\n[A]Singin' sweet songs of [E]melodies pure and true\n[D]Sayin', \"This is my message to [A]you-ou-ou\"\n{end_of_verse}\n\n{chorus}\n\n{start_of_verse: Verse}\n[A]Rise up this mornin', smiled with the [E]risin' sun\n[A]Three little birds pitch by [D]my doorstep\n[A]Singin' sweet songs of [E]melodies pure and true\n[D]Sayin', \"This is my message to [A]you-ou-ou\"\n{end_of_verse}\n\n{chorus}\n\n{comment: Repeat chorus to fade, keep it joyful}\n\n{start_of_note: Strum Pattern, for=guitar}\nDown on beat 2-and, down-up on beat 4-and.\nMute the strings on beats 1 and 3 for the classic reggae chop.\n\n    1  +  2  +  3  +  4  +\n    x     D     x     D  U\n{end_of_note}\n\n{start_of_note: Bass Line, for=bass}\nRoot note on beat 1, fifth on beat 3.\nKeep it simple and locked with the kick drum.\nA section: A(1) - E(3)\nD section: D(1) - A(3)\nE section: E(1) - B(3)\n{end_of_note}\n",
+      "createdAt": 1797484790832,
+      "updatedAt": 1797484790832
+    },
+    {
+      "id": "seed-twist-and-shout",
+      "title": "Twist and Shout",
+      "artist": "The Beatles",
+      "key": "D",
+      "bpm": 125,
+      "duration": 153,
+      "tags": [
+        "rock-n-roll",
+        "classic",
+        "crowd-pleaser",
+        "upbeat"
+      ],
+      "content": "{title: Twist and Shout}\n{artist: The Beatles}\n{key: D}\n{bpm: 125}\n{time: 4/4}\n{duration: 2:33}\n{tags: rock-n-roll, classic, crowd-pleaser, upbeat}\n\n{start_of_chorus: Chorus}\nWell [D]shake it up [G]baby now, [A]twist and [A7]shout\n[D]Come on, come on, [G]come on, come on, [A]baby now [A7]\nCome on and [D]work it on [G]out [A] [A7]\n{end_of_chorus}\n\n{start_of_verse: Verse 1}\nWell [D]work it on [G]out [A]honey [A7]\nYou [D]know you look so [G]good [A] [A7]\nYou [D]know you got me [G]goin' now [A] [A7]\nJust like I [D]knew you [G]would [A] [A7]\n{end_of_verse}\n\n{chorus}\n\n{start_of_verse: Verse 2}\nYou [D]know you twist little [G]girl [A] [A7]\nYou [D]know you twist so [G]fine [A] [A7]\n[D]Come on and twist a little [G]closer now [A] [A7]\nAnd let me [D]know that you're [G]mine [A] [A7]\n{end_of_verse}\n\n{chorus}\n\n{comment: \"Aaaaaah\" section — build and scream!}\n\n{chorus}\n\n{comment: Repeat, build to frenzy, end big on D}\n",
+      "createdAt": 1797484790833,
+      "updatedAt": 1797484790833
+    },
+    {
+      "id": "seed-use-somebody",
+      "title": "Use Somebody",
+      "artist": "Kings of Leon",
+      "key": "C",
+      "bpm": 135,
+      "duration": 230,
+      "tags": [
+        "indie-rock",
+        "anthem",
+        "2000s",
+        "crowd-pleaser"
+      ],
+      "content": "{title: Use Somebody}\n{artist: Kings of Leon}\n{key: C}\n{bpm: 135}\n{time: 4/4}\n{duration: 3:50}\n{tags: indie-rock, anthem, 2000s, crowd-pleaser}\n\n{start_of_verse: Verse 1}\n[C]I've been roaming a[Em]round, always looking down\nAt [Am]all I see\n[F]Painted faces fill the [C]places I can't reach\n{end_of_verse}\n\n{start_of_verse: Verse 2}\n[C]You know that I could [Em]use somebody\n[Am]You know that I could [F]use somebody\n{end_of_verse}\n\n{start_of_verse: Verse 3}\n[C]Someone like you and [Em]all you know and how you [Am]speak\nCountless lovers under[F]cover of the street\n{end_of_verse}\n\n{start_of_verse: Verse 4}\n[C]You know that I could [Em]use somebody\n[Am]You know that I could [F]use somebody\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[C]Someone like [Em]you [Am] [F]\nOh, [C]someone like [Em]you [Am] [F]\n{end_of_chorus}\n\n{start_of_verse: Verse 5}\n[C]Off in the night while you [Em]live it up I'm off to [Am]sleep\nWaging wars to shape the [F]poet and the beat\n{end_of_verse}\n\n{start_of_verse: Verse 6}\n[C]I hope it's gonna [Em]make you notice\n[Am]I hope it's gonna [F]make you notice\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[C]Someone like [Em]me [Am] [F]\nOh, [C]someone like [Em]me [Am] [F]\nOh, [C]someone like [Em]me, some[Am]body [F]\n{end_of_chorus}\n\n{start_of_bridge: Bridge}\n[Am]I'm ready now, [Am]I'm ready now\n[F]I'm ready now, [F]I'm ready now\n[Am]I'm ready now, [Am]I'm ready now\n[F]I'm ready now [F]\n{end_of_bridge}\n\n{start_of_chorus: Chorus}\n[C]Someone like [Em]you [Am] [F]\nOh, [C]someone like [Em]you [Am] [F]\nOh, [C]someone like [Em]you, some[Am]body [F]\n{end_of_chorus}\n",
+      "createdAt": 1797484790833,
+      "updatedAt": 1797484790833
+    },
+    {
+      "id": "seed-wagon-wheel",
+      "title": "Wagon Wheel",
+      "artist": "Old Crow Medicine Show",
+      "key": "A",
+      "bpm": 152,
+      "duration": 235,
+      "tags": [
+        "country",
+        "folk",
+        "singalong",
+        "crowd-pleaser"
+      ],
+      "content": "{title: Wagon Wheel}\n{artist: Old Crow Medicine Show}\n{key: A}\n{bpm: 152}\n{time: 4/4}\n{duration: 3:55}\n{tags: country, folk, singalong, crowd-pleaser}\n\n{start_of_verse: Verse 1}\n[A]Headed down south to the [E]land of the pines\nI'm [F#m]thumbin' my way into [D]North Caroline\n[A]Starin' up the road and [E]pray to God I see [D]headlights\n[A]I made it down the coast in [E]seventeen hours\n[F#m]Pickin' me a bouquet of [D]dogwood flowers\nAnd I'm a-[A]hopin' for Raleigh, I can [E]see my baby to[D]night\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nSo [A]rock me mama like a [E]wagon wheel\n[F#m]Rock me mama any [D]way you feel\n[A]Hey, [E]mama [D]rock me\n[A]Rock me mama like the [E]wind and the rain\n[F#m]Rock me mama like a [D]south-bound train\n[A]Hey, [E]mama [D]rock me\n{end_of_chorus}\n\n{start_of_verse: Verse 2}\n[A]Runnin' from the cold up in [E]New England\nI was [F#m]born to be a fiddler in an [D]old-time string band\nMy [A]baby plays the guitar, [E]I pick a banjo [D]now\n[A]Oh, the north country [E]winters keep a-gettin' me down\nI [F#m]lost my money playin' [D]poker so I had to leave town\nBut I [A]ain't a-turnin' back to [E]livin' that old life no [D]more\n{end_of_verse}\n\n{chorus}\n\n{start_of_verse: Verse 3}\n[A]Walkin' to the south [E]out of Roanoke\nI caught a [F#m]trucker out of Philly, had a [D]nice long toke\nBut [A]he's a-headed west from the [E]Cumberland [D]Gap\nTo [A]Johnson City, [E]Tennessee\nAnd [F#m]he's gotta get a [D]move on before the sun\nI hear my [A]baby callin' my name and I [E]know that she's the only [D]one\n{end_of_verse}\n\n{chorus}\n\n{comment: Big singalong ending, let the crowd carry the last chorus}\n",
+      "createdAt": 1797484790834,
+      "updatedAt": 1797484790834
+    },
+    {
+      "id": "seed-wish-you-were-here",
+      "title": "Wish You Were Here",
+      "artist": "Pink Floyd",
+      "key": "G",
+      "bpm": 60,
+      "duration": 334,
+      "tags": [
+        "classic-rock",
+        "acoustic",
+        "emotional",
+        "singalong"
+      ],
+      "content": "{title: Wish You Were Here}\n{artist: Pink Floyd}\n{key: G}\n{bpm: 60}\n{time: 4/4}\n{duration: 5:34}\n{tags: classic-rock, acoustic, emotional, singalong}\n\n{start_of_verse: Intro}\n[Em7] [G] [Em7] [G]\n[Em7] [A7sus4] [Em7] [A7sus4]\n[G] [G]\n{end_of_verse}\n\n{start_of_verse: Verse 1}\n[C]So, so you think you can [D]tell\nHeaven from [Am]hell, blue skies from [G]pain\nCan you tell a green [D]field from a cold steel [C]rail\nA smile from a [Am]veil, do you think you can [G]tell\n{end_of_verse}\n\n{start_of_verse: Verse 2}\nDid they get you to [C]trade your heroes for [D]ghosts\nHot ashes for [Am]trees, hot air for a [G]cool breeze\nCold comfort for [D]change, did you ex[C]change\nA walk-on part in the [Am]war for a lead role in a [G]cage\n{end_of_verse}\n\n{start_of_chorus: Chorus}\n[Em7]How I wish, how I wish you were [A7sus4]here\nWe're just [G]two lost souls swimming in a fish bowl\n[Em7]Year after year\n[A7sus4]Running over the same old ground\n[G]What have we found? The same old fears\n[Em7]Wish you were [G]here\n{end_of_chorus}\n\n{comment: Repeat intro picking, then repeat verse and chorus}\n\n{chorus}\n",
+      "createdAt": 1797484790834,
+      "updatedAt": 1797484790834
+    },
+    {
+      "id": "seed-wonderwall",
+      "title": "Wonderwall",
+      "artist": "Oasis",
+      "key": "F#m",
+      "bpm": 87,
+      "duration": 258,
+      "tags": [
+        "britpop",
+        "classic",
+        "singalong",
+        "acoustic"
+      ],
+      "techNotes": "House lights up — crowd will sing. Cut monitors, vocals through FOH only. Warm amber wash.",
+      "content": "{title: Wonderwall}\n{artist: Oasis}\n{key: F#m}\n{bpm: 87}\n{time: 4/4}\n{duration: 4:18}\n{tags: britpop, classic, singalong, acoustic}\n{tech_notes: House lights up — crowd will sing. Cut monitors, vocals through FOH only. Warm amber wash.}\n\n{start_of_verse: Verse 1}\n[Em7]Today is [G]gonna be the day that they're\n[Dsus4]Gonna throw it back to [A7sus4]you\n[Em7]By now you [G]should've somehow\nRe-a[Dsus4]lized what you gotta [A7sus4]do\n[Em7]I don't believe that [G]anybody\n[Dsus4]Feels the way I [A7sus4]do\nAbout you [Em7]now [G] [Dsus4] [A7sus4]\n{end_of_verse}\n\n{start_of_verse: Verse 2}\n[Em7]Backbeat, the [G]word is on the street that the\n[Dsus4]Fire in your heart is [A7sus4]out\n[Em7]I'm sure you've [G]heard it all before but you\n[Dsus4]Never really had a [A7sus4]doubt\n[Em7]I don't believe that [G]anybody\n[Dsus4]Feels the way I [A7sus4]do\nAbout you [Em7]now [G] [Dsus4] [A7sus4]\n{end_of_verse}\n\n{start_of_bridge: Pre-Chorus}\nAnd [C]all the roads we [D]have to walk are [Em7]winding\nAnd [C]all the lights that [D]lead us there are [Em7]blinding\n[C]There are many [D]things that I would\n[G]Like to [D/F#]say to [Em7]you but I don't know [A7sus4]how\n{end_of_bridge}\n\n{start_of_chorus: Chorus}\nBecause [Em7]maybe [G] [Dsus4]\nYou're gonna be the one that [A7sus4]saves me\n[Em7]And after [G]all [Dsus4]\nYou're my wonder[A7sus4]wall\n{end_of_chorus}\n\n{start_of_verse: Verse 3}\n[Em7]Today was [G]gonna be the day but they'll\n[Dsus4]Never throw it back to [A7sus4]you\n[Em7]By now you [G]should've somehow\nRe-a[Dsus4]lized what you're not to [A7sus4]do\n[Em7]I don't believe that [G]anybody\n[Dsus4]Feels the way I [A7sus4]do\nAbout you [Em7]now [G] [Dsus4] [A7sus4]\n{end_of_verse}\n\n{start_of_bridge: Pre-Chorus}\nAnd [C]all the roads that [D]lead you there were [Em7]winding\nAnd [C]all the lights that [D]light the way are [Em7]blinding\n[C]There are many [D]things that I would\n[G]Like to [D/F#]say to [Em7]you but I don't know [A7sus4]how\n{end_of_bridge}\n\n{chorus}\n\n{chorus}\n\n{comment: Repeat chorus and fade}\n",
+      "createdAt": 1797484790834,
+      "updatedAt": 1797484790834
+    },
+    {
+      "id": "seed-zombie",
+      "title": "Zombie",
+      "artist": "The Cranberries",
+      "key": "Em",
+      "bpm": 83,
+      "duration": 306,
+      "tags": [
+        "alternative",
+        "rock",
+        "90s",
+        "singalong"
+      ],
+      "techNotes": "Green/cold wash for verses. Hard red on chorus. Heavy delay on vocal \"zombie\" hits.",
+      "content": "{title: Zombie}\n{artist: The Cranberries}\n{key: Em}\n{bpm: 83}\n{time: 4/4}\n{duration: 5:06}\n{tags: alternative, rock, 90s, singalong}\n{tech_notes: Green/cold wash for verses. Hard red on chorus. Heavy delay on vocal \"zombie\" hits.}\n\n{start_of_verse: Verse 1}\n[Em]Another [C]head hangs lowly\n[G]Child is slowly [D/F#]taken\n[Em]And the violence [C]caused such silence\n[G]Who are we mis[D/F#]taken\n{end_of_verse}\n\n{start_of_verse: Pre-Chorus}\nBut you [Em]see, it's not me\nIt's not [C]my family\nIn your [G]head, in your head\nThey are [D/F#]fighting\n{end_of_verse}\n\n{start_of_verse: Verse 2}\nWith their [Em]tanks and their [C]bombs\nAnd their [G]bombs and their [D/F#]guns\nIn your [Em]head, in your [C]head\nThey are [G]crying [D/F#]\n{end_of_verse}\n\n{start_of_chorus: Chorus}\nIn your [Em]head, in your [C]head\nZom[G]bie, zom[D/F#]bie, zombie-ie-ie\nOh [Em]oh oh oh [C]oh oh oh oh\n[G]Oh oh [D/F#]oh oh\n{end_of_chorus}\n\n{start_of_verse: Verse 3}\n[Em]Another [C]mother's breakin'\n[G]Heart is taking [D/F#]over\n[Em]When the violence [C]causes silence\n[G]We must be mis[D/F#]taken\n{end_of_verse}\n\n{start_of_verse: Pre-Chorus}\nIt's the [Em]same old theme\nSince nine[C]teen-sixteen\nIn your [G]head, in your head\nThey're still [D/F#]fighting\n{end_of_verse}\n\n{start_of_verse}\nWith their [Em]tanks and their [C]bombs\nAnd their [G]bombs and their [D/F#]guns\nIn your [Em]head, in your [C]head\nThey are [G]dying [D/F#]\n{end_of_verse}\n\n{chorus}\n\n{chorus}\n",
+      "createdAt": 1797484790835,
+      "updatedAt": 1797484790835
+    }
+  ],
+  "setlists": [
+    {
+      "id": "seed-acoustic-sundown",
+      "name": "Acoustic Sundown",
+      "date": "2026-03-22",
+      "venue": "Garden Terrace Café",
+      "sets": [
+        {
+          "name": "Full Set",
+          "songIds": [
+            "seed-wish-you-were-here",
+            "seed-redemption-song",
+            "seed-jolene",
+            "seed-stand-by-me",
+            "seed-take-me-home-country-roads",
+            "seed-let-it-be",
+            "seed-wagon-wheel"
+          ]
+        }
+      ],
+      "notes": "Intimate setting, all acoustic. No PA — play quietly.",
+      "createdAt": 1797484790768,
+      "updatedAt": 1797484790768
+    },
+    {
+      "id": "seed-brit-rock",
+      "name": "Brit Rock",
+      "date": "2026-05-03",
+      "venue": "The Crown Pub",
+      "sets": [
+        {
+          "name": "Full Set",
+          "songIds": [
+            "seed-wonderwall",
+            "seed-don-t-look-back-in-anger",
+            "seed-mr-brightside",
+            "seed-zombie",
+            "seed-use-somebody"
+          ]
+        }
+      ],
+      "notes": "UK anthems. Expect the crowd to sing louder than you.",
+      "createdAt": 1797484790768,
+      "updatedAt": 1797484790768
+    },
+    {
+      "id": "seed-classic-rock-night",
+      "name": "Classic Rock Night",
+      "date": "2026-03-08",
+      "venue": "The Warehouse",
+      "sets": [
+        {
+          "name": "Set 1",
+          "songIds": [
+            "seed-smoke-on-the-water",
+            "seed-sweet-home-alabama",
+            "seed-summer-of-69",
+            "seed-eye-of-the-tiger",
+            "seed-should-i-stay-or-should-i-go"
+          ],
+          "notes": "High energy openers — keep the crowd moving"
+        },
+        {
+          "name": "Set 2",
+          "songIds": [
+            "seed-hotel-california",
+            "seed-sultans-of-swing",
+            "seed-sweet-child-o-mine",
+            "seed-livin-on-a-prayer"
+          ],
+          "notes": "Build to the big sing-along closer"
+        }
+      ],
+      "notes": "Loud and proud. Full band, no acoustic breaks.",
+      "createdAt": 1797484790768,
+      "updatedAt": 1797484790768
+    },
+    {
+      "id": "seed-crowd-pleasers",
+      "name": "Crowd Pleasers",
+      "date": "2026-04-12",
+      "venue": "Festival Main Stage",
+      "sets": [
+        {
+          "name": "Set 1",
+          "songIds": [
+            "seed-twist-and-shout",
+            "seed-brown-eyed-girl",
+            "seed-proud-mary",
+            "seed-hey-ya",
+            "seed-mr-brightside"
+          ]
+        },
+        {
+          "name": "Set 2",
+          "songIds": [
+            "seed-don-t-stop-believin",
+            "seed-use-somebody",
+            "seed-zombie",
+            "seed-knockin-on-heaven-s-door",
+            "seed-wonderwall"
+          ],
+          "notes": "Wonderwall last — let the crowd take over"
+        }
+      ],
+      "notes": "Festival slot, 45 min. Every song a hit, no downtime.",
+      "createdAt": 1797484790768,
+      "updatedAt": 1797484790768
+    },
+    {
+      "id": "seed-latin-vibes",
+      "name": "Latin & Feel-Good Vibes",
+      "date": "2026-04-19",
+      "venue": "Rooftop Bar",
+      "sets": [
+        {
+          "name": "Full Set",
+          "songIds": [
+            "seed-la-bamba",
+            "seed-three-little-birds",
+            "seed-i-m-yours",
+            "seed-riptide",
+            "seed-have-you-ever-seen-the-rain",
+            "seed-no-woman-no-cry"
+          ]
+        }
+      ],
+      "notes": "Sunset set. Keep it warm and groovy.",
+      "createdAt": 1797484790768,
+      "updatedAt": 1797484790768
+    }
+  ]
+}
